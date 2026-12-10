@@ -1,0 +1,64 @@
+{
+  "name": "Nuvio + IPTV (iOS builds)",
+  "identifier": "io.github.mark12postma-prog.nuvio-iptv-ios-release-check",
+  "subtitle": "Unofficial auto-updating source for the Nuvio + IPTV iOS releases",
+  "description": "Nuvio + IPTV for iPhone and iPad. Builds come straight from the GitHub Releases of CoreyHayward/NuvioPlusIPTV-IOS.",
+  "iconURL": "https://github.com/CoreyHayward.png",
+  "website": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS",
+  "tintColor": "#6E56CF",
+  "apps": [
+    {
+      "name": "Nuvio + IPTV",
+      "bundleIdentifier": "com.nuvio.iptv.app",
+      "developerName": "CoreyHayward",
+      "subtitle": "Nuvio with Live TV, catch-up and your provider's films and series",
+      "localizedDescription": "Nuvio + IPTV for iPhone and iPad. Builds come straight from the GitHub Releases of CoreyHayward/NuvioPlusIPTV-IOS.",
+      "iconURL": "https://github.com/CoreyHayward.png",
+      "tintColor": "#6E56CF",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.0-beta.6",
+          "buildVersion": "180",
+          "date": "2026-12-09T19:50:28Z",
+          "localizedDescription": "# Nuvio + IPTV iOS 1.1.0-beta.6 (build 180)\n\n- Fixed an iOS initialization error that could stop On Demand movie and series imports.\n- Live TV background work now starts with the app, so On Demand and provider sources can load without opening Live TV settings first.\n- Added On Demand import failure details to the Live TV Start-Up Report.\n\nThis pre-release includes the unsigned Release IPA. It was built from commit 124e2aff503a25e2fd152a4b6089cb5393a6f506, whose source tree matches the release tag on main. Sign the IPA with a compatible Apple identity and provisioning profile before installing it.\n\nThe release assets include the dependency inventory, SBOM, source notice, license texts, and SHA-256 checksum.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build180/Nuvio-full-unsigned-arm64.ipa",
+          "size": 87661201,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "1.1.0-beta.6",
+          "buildVersion": "177",
+          "date": "2026-12-09T15:30:52Z",
+          "localizedDescription": "# Nuvio + IPTV iOS 1.1.0-beta.6\n\nUnsigned Release IPA for direct sharing. This is a pre-release and requires signing with a compatible Apple identity and provisioning profile before installation.\n\nBuilt in Release configuration on Codemagic as build 177 from source commit `e4f929de5a2919023a43066cce01643151d29eae`. The app source matches the code promoted from `dev` to `main` for this release. See the [iOS feature checklist](https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/blob/main/README.md) for ported features and known iOS gaps.\n\nRelease assets include the dependency inventory, SBOM, source notice, third-party notices, license texts, and IPA checksum.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build177/Nuvio-full-unsigned-arm64.ipa",
+          "size": 87654104,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "1.1.0-beta.3",
+          "buildVersion": "176",
+          "date": "2026-12-08T08:43:08Z",
+          "localizedDescription": "# Nuvio + IPTV iOS 1.1.0-beta.3\n\nUnsigned iOS IPA built from main commit 2a78ec1aaa2c28ad2f09fb3b8d54bf15082420a0.\n\nThis IPA requires signing with a compatible Apple identity and provisioning profile before installation.\nThe release assets include the dependency inventory, SBOM, source notice, license notices, and SHA-256 checksum.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.3-build176/Nuvio-full-unsigned-arm64.ipa",
+          "size": 73792997,
+          "minOSVersion": "16.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
+        }
+      },
+      "version": "1.1.0-beta.6",
+      "versionDate": "2026-12-09T19:50:28Z",
+      "versionDescription": "# Nuvio + IPTV iOS 1.1.0-beta.6 (build 180)\n\n- Fixed an iOS initialization error that could stop On Demand movie and series imports.\n- Live TV background work now starts with the app, so On Demand and provider sources can load without opening Live TV settings first.\n- Added On Demand import failure details to the Live TV Start-Up Report.\n\nThis pre-release includes the unsigned Release IPA. It was built from commit 124e2aff503a25e2fd152a4b6089cb5393a6f506, whose source tree matches the release tag on main. Sign the IPA with a compatible Apple identity and provisioning profile before installing it.\n\nThe release assets include the dependency inventory, SBOM, source notice, license texts, and SHA-256 checksum.",
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build180/Nuvio-full-unsigned-arm64.ipa",
+      "size": 87661201
+    }
+  ],
+  "news": [],
+  "sourceURL": "https://raw.githubusercontent.com/mark12postma-prog/Nuvio-iptv-iOS-release-check/main/source.json"
+}
