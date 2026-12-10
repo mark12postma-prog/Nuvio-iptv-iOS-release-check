@@ -1,0 +1,10 @@
+{
+  "upstream": "CoreyHayward/NuvioPlusIPTV-IOS",
+  "sourceName": "Nuvio + IPTV (iOS builds)",
+  "appName": "Nuvio + IPTV",
+  "iconURL": "https://github.com/CoreyHayward.png",
+  "includePrereleases": true,
+  "preferFull": true,
+  "assetMatch": "",
+  "keepVersions": 5
+}
