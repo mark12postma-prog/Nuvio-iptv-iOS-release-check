@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.0-beta.10",
+          "buildVersion": "237",
+          "date": "2026-12-23T11:55:08Z",
+          "localizedDescription": "# Nuvio + IPTV iOS 1.1.0-beta.10\n\nUnsigned iOS IPA from source commit f00b32e5074b6a558f6408959a774f9a99d9d4c7.\n\n## What's changed\n\n- Smoother Live TV guide and EPG scrolling.\n- Eligible direct HTTP(S) background downloads. Force-quitting cancels active downloads, and some sources remain foreground-only.\n- App-scoped WireGuard and OpenVPN for Live TV and playback. This is not device-wide routing and does not cover background downloads.\n- Upstream library and Simkl rewatch/status updates.\n- NuTube and Music pages are disabled in this release.\n\nThis IPA requires signing with a compatible Apple identity and provisioning profile before installation.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build237/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104003195,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.0-beta.6",
           "buildVersion": "205",
           "date": "2026-12-18T01:32:17Z",
@@ -61,11 +70,11 @@
           "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
         }
       },
-      "version": "1.1.0-beta.6",
-      "versionDate": "2026-12-18T01:32:17Z",
-      "versionDescription": "# Nuvio + IPTV iOS 1.1.0-beta.6\n\nUnsigned iOS IPA built from main commit a1243fbc2fc15193dc347eaac3742793b8fc37cb.\n\nThis IPA requires signing with a compatible Apple identity and provisioning profile before installation.",
-      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build205/Nuvio-full-unsigned-arm64.ipa",
-      "size": 87892570
+      "version": "1.1.0-beta.10",
+      "versionDate": "2026-12-23T11:55:08Z",
+      "versionDescription": "# Nuvio + IPTV iOS 1.1.0-beta.10\n\nUnsigned iOS IPA from source commit f00b32e5074b6a558f6408959a774f9a99d9d4c7.\n\n## What's changed\n\n- Smoother Live TV guide and EPG scrolling.\n- Eligible direct HTTP(S) background downloads. Force-quitting cancels active downloads, and some sources remain foreground-only.\n- App-scoped WireGuard and OpenVPN for Live TV and playback. This is not device-wide routing and does not cover background downloads.\n- Upstream library and Simkl rewatch/status updates.\n- NuTube and Music pages are disabled in this release.\n\nThis IPA requires signing with a compatible Apple identity and provisioning profile before installation.",
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build237/Nuvio-full-unsigned-arm64.ipa",
+      "size": 104003195
     }
   ],
   "news": [],
