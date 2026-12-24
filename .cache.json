@@ -19,16 +19,6 @@
       "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
     }
   },
-  "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.3-build176/Nuvio-full-unsigned-arm64.ipa": {
-    "bundleIdentifier": "com.nuvio.iptv.app",
-    "version": "1.1.0-beta.3",
-    "buildVersion": "176",
-    "minOSVersion": "16.1",
-    "displayName": "Nuvio",
-    "privacy": {
-      "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
-    }
-  },
   "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build205/Nuvio-full-unsigned-arm64.ipa": {
     "bundleIdentifier": "com.nuvio.iptv.app",
     "version": "1.1.0-beta.6",
@@ -43,6 +33,16 @@
     "bundleIdentifier": "com.nuvio.iptv.app",
     "version": "1.1.0-beta.10",
     "buildVersion": "237",
+    "minOSVersion": "16.1",
+    "displayName": "Nuvio",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
+    }
+  },
+  "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build239/Nuvio-full-unsigned-arm64.ipa": {
+    "bundleIdentifier": "com.nuvio.iptv.app",
+    "version": "1.1.0-beta.10",
+    "buildVersion": "239",
     "minOSVersion": "16.1",
     "displayName": "Nuvio",
     "privacy": {
