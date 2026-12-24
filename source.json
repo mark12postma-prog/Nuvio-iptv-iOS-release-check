@@ -20,6 +20,33 @@
       "versions": [
         {
           "version": "1.1.0-beta.10",
+          "buildVersion": "242",
+          "date": "2026-12-24T18:01:17Z",
+          "localizedDescription": "Fixed Built-in Usenet not appearing in the normal movie and TV episode stream picker on iOS.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build242/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104044084,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "1.1.0-beta.10",
+          "buildVersion": "241",
+          "date": "2026-12-24T16:54:17Z",
+          "localizedDescription": "Christmas Eve hotfix (Build 241)\n\n- Fixed sports scores overlapping the fullscreen player back button. Scores now appear in the Game action area.\n- Improved native Picture-in-Picture presentation while browsing the app, targeting reports of the floating video disappearing on some iPhones. Tested on a working device; confirmation on affected devices is still welcome.\n\nThanks for testing and Merry Christmas!",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build241/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104042126,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "1.1.0-beta.10",
+          "buildVersion": "240",
+          "date": "2026-12-24T11:18:54Z",
+          "localizedDescription": "## What's new\n- New Picture-in-Picture button in the player: keep watching while browsing the app, then expand back into the same player.\n- Fixed an issue where the integrated VPN could disconnect when using Picture-in-Picture. VPN protection remains enforced during supported PiP playback.\n\nThanks to everyone testing and reporting issues. Merry Christmas! ❤️",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build240/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104030198,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "1.1.0-beta.10",
           "buildVersion": "239",
           "date": "2026-12-23T19:05:38Z",
           "localizedDescription": "## What's fixed in build 239\n\n- Fixed a crash when opening the Sports Hub filter/settings button.\n- Live TV now waits for saved channels to load rather than briefly showing “No channels found” and “Update now”.\n- Improved Sports Hub refresh handling: fewer unnecessary requests for quiet leagues, retries back off when an individual league returns an error, and saved scores remain visible without a misleading service-wide warning.\n\nThis prerelease reuses the exact tested unsigned ARM64 Release IPA from GetMac build 239. NuTube and Music remain disabled. Sideloading requires signing with a compatible Apple identity and provisioning profile.",
@@ -35,33 +62,6 @@
           "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build237/Nuvio-full-unsigned-arm64.ipa",
           "size": 104003195,
           "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.6",
-          "buildVersion": "205",
-          "date": "2026-12-18T01:32:17Z",
-          "localizedDescription": "# Nuvio + IPTV iOS 1.1.0-beta.6\n\nUnsigned iOS IPA built from main commit a1243fbc2fc15193dc347eaac3742793b8fc37cb.\n\nThis IPA requires signing with a compatible Apple identity and provisioning profile before installation.",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build205/Nuvio-full-unsigned-arm64.ipa",
-          "size": 87892570,
-          "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.6",
-          "buildVersion": "180",
-          "date": "2026-12-09T19:50:28Z",
-          "localizedDescription": "# Nuvio + IPTV iOS 1.1.0-beta.6 (build 180)\n\n- Fixed an iOS initialization error that could stop On Demand movie and series imports.\n- Live TV background work now starts with the app, so On Demand and provider sources can load without opening Live TV settings first.\n- Added On Demand import failure details to the Live TV Start-Up Report.\n\nThis pre-release includes the unsigned Release IPA. It was built from commit 124e2aff503a25e2fd152a4b6089cb5393a6f506, whose source tree matches the release tag on main. Sign the IPA with a compatible Apple identity and provisioning profile before installing it.\n\nThe release assets include the dependency inventory, SBOM, source notice, license texts, and SHA-256 checksum.",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build180/Nuvio-full-unsigned-arm64.ipa",
-          "size": 87661201,
-          "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.6",
-          "buildVersion": "177",
-          "date": "2026-12-09T15:30:52Z",
-          "localizedDescription": "# Nuvio + IPTV iOS 1.1.0-beta.6\n\nUnsigned Release IPA for direct sharing. This is a pre-release and requires signing with a compatible Apple identity and provisioning profile before installation.\n\nBuilt in Release configuration on Codemagic as build 177 from source commit `e4f929de5a2919023a43066cce01643151d29eae`. The app source matches the code promoted from `dev` to `main` for this release. See the [iOS feature checklist](https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/blob/main/README.md) for ported features and known iOS gaps.\n\nRelease assets include the dependency inventory, SBOM, source notice, third-party notices, license texts, and IPA checksum.",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.6-build177/Nuvio-full-unsigned-arm64.ipa",
-          "size": 87654104,
-          "minOSVersion": "16.1"
         }
       ],
       "appPermissions": {
@@ -71,10 +71,10 @@
         }
       },
       "version": "1.1.0-beta.10",
-      "versionDate": "2026-12-23T19:05:38Z",
-      "versionDescription": "## What's fixed in build 239\n\n- Fixed a crash when opening the Sports Hub filter/settings button.\n- Live TV now waits for saved channels to load rather than briefly showing “No channels found” and “Update now”.\n- Improved Sports Hub refresh handling: fewer unnecessary requests for quiet leagues, retries back off when an individual league returns an error, and saved scores remain visible without a misleading service-wide warning.\n\nThis prerelease reuses the exact tested unsigned ARM64 Release IPA from GetMac build 239. NuTube and Music remain disabled. Sideloading requires signing with a compatible Apple identity and provisioning profile.",
-      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build239/Nuvio-full-unsigned-arm64.ipa",
-      "size": 104018714
+      "versionDate": "2026-12-24T18:01:17Z",
+      "versionDescription": "Fixed Built-in Usenet not appearing in the normal movie and TV episode stream picker on iOS.",
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build242/Nuvio-full-unsigned-arm64.ipa",
+      "size": 104044084
     }
   ],
   "news": [],
