@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "1.1.0-beta.10",
+          "buildVersion": "253",
+          "date": "2026-12-30T11:21:22Z",
+          "localizedDescription": "# Nuvio + IPTV for iOS – Beta 10 (Build 253)\n\n## Sports Hub\n- Faster channel and guide matching with persistent cache reuse between launches.\n- Guide-only sports such as darts restore much sooner; improved live score refresh and channel matching.\n- Fixed the Channels From region selector and scoped setting persistence.\n- New sports card styles, consistent posters, My Sports, league choices, spoiler controls, point spreads and better team-name matching.\n\n## Live TV and settings\n- Reorganised Live TV & Extras settings into submenus.\n- Improved guide tabs, channel discovery, missing programme end times, per-guide refresh safeguards and shared guide time shifts.\n- Fixed native iOS picker behaviour in Sports and Quality Rules.\n- Improved Xtream backup-host and Stalker portal handling.\n\n## On Demand\n- Improved Tidy View, banners and posters; add genre and director rows to Home.\n- Fixes for series details, season selection, episode refresh and partial playlist imports.\n\n## Sync and stability\n- Fixed cross-platform favourite and settings sync for compatible versions (#329).\n- Preserve existing playlist/add-on data when temporary responses are empty.\n- Improved Trakt endpoint compatibility, Usenet sync, expired-link recovery, and privacy report redaction.\n\nNuTube and Music remain disabled on iOS. Cross-platform sync should be tested with updated TV/Android builds; back up your settings before testing across older versions.\n\nThe unsigned IPA requires signing before installation. Thank…",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build253/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104935007,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "1.1.0-beta.10",
           "buildVersion": "244",
           "date": "2026-12-27T15:25:50Z",
           "localizedDescription": "# Nuvio + IPTV for iOS – Beta 10 (Build 244)\n\nCore iOS parity update with fixes from the latest Android Mobile release.\n\n- Downloaded videos can now play offline even when in-app VPN protection is enabled. Network playback still requires a protected connection when configured.\n- Improved playlist and On Demand refresh reliability: preserve existing content if a provider response fails.\n- Stream format selection per playlist or across all playlists, with confirmation.\n- Improved multi-channel and group reordering, On Demand category ordering, and playlist selection.\n- Sports Hub league following, filtering, and channel matching improvements.\n- ClearKey playback, profile/account-switch sync safeguards, download error handling, and other upstream fixes.\n\nNuTube and Music remain disabled on iOS; the focus is on core playback and stability. The unsigned IPA requires signing before installation.\n\nThanks to everyone testing and reporting issues!",
@@ -53,15 +62,6 @@
           "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build240/Nuvio-full-unsigned-arm64.ipa",
           "size": 104030198,
           "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.10",
-          "buildVersion": "239",
-          "date": "2026-12-23T19:05:38Z",
-          "localizedDescription": "## What's fixed in build 239\n\n- Fixed a crash when opening the Sports Hub filter/settings button.\n- Live TV now waits for saved channels to load rather than briefly showing “No channels found” and “Update now”.\n- Improved Sports Hub refresh handling: fewer unnecessary requests for quiet leagues, retries back off when an individual league returns an error, and saved scores remain visible without a misleading service-wide warning.\n\nThis prerelease reuses the exact tested unsigned ARM64 Release IPA from GetMac build 239. NuTube and Music remain disabled. Sideloading requires signing with a compatible Apple identity and provisioning profile.",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build239/Nuvio-full-unsigned-arm64.ipa",
-          "size": 104018714,
-          "minOSVersion": "16.1"
         }
       ],
       "appPermissions": {
@@ -71,10 +71,10 @@
         }
       },
       "version": "1.1.0-beta.10",
-      "versionDate": "2026-12-27T15:25:50Z",
-      "versionDescription": "# Nuvio + IPTV for iOS – Beta 10 (Build 244)\n\nCore iOS parity update with fixes from the latest Android Mobile release.\n\n- Downloaded videos can now play offline even when in-app VPN protection is enabled. Network playback still requires a protected connection when configured.\n- Improved playlist and On Demand refresh reliability: preserve existing content if a provider response fails.\n- Stream format selection per playlist or across all playlists, with confirmation.\n- Improved multi-channel and group reordering, On Demand category ordering, and playlist selection.\n- Sports Hub league following, filtering, and channel matching improvements.\n- ClearKey playback, profile/account-switch sync safeguards, download error handling, and other upstream fixes.\n\nNuTube and Music remain disabled on iOS; the focus is on core playback and stability. The unsigned IPA requires signing before installation.\n\nThanks to everyone testing and reporting issues!",
-      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build244/Nuvio-full-unsigned-arm64.ipa",
-      "size": 104137127
+      "versionDate": "2026-12-30T11:21:22Z",
+      "versionDescription": "# Nuvio + IPTV for iOS – Beta 10 (Build 253)\n\n## Sports Hub\n- Faster channel and guide matching with persistent cache reuse between launches.\n- Guide-only sports such as darts restore much sooner; improved live score refresh and channel matching.\n- Fixed the Channels From region selector and scoped setting persistence.\n- New sports card styles, consistent posters, My Sports, league choices, spoiler controls, point spreads and better team-name matching.\n\n## Live TV and settings\n- Reorganised Live TV & Extras settings into submenus.\n- Improved guide tabs, channel discovery, missing programme end times, per-guide refresh safeguards and shared guide time shifts.\n- Fixed native iOS picker behaviour in Sports and Quality Rules.\n- Improved Xtream backup-host and Stalker portal handling.\n\n## On Demand\n- Improved Tidy View, banners and posters; add genre and director rows to Home.\n- Fixes for series details, season selection, episode refresh and partial playlist imports.\n\n## Sync and stability\n- Fixed cross-platform favourite and settings sync for compatible versions (#329).\n- Preserve existing playlist/add-on data when temporary responses are empty.\n- Improved Trakt endpoint compatibility, Usenet sync, expired-link recovery, and privacy report redaction.\n\nNuTube and Music remain disabled on iOS. Cross-platform sync should be tested with updated TV/Android builds; back up your settings before testing across older versions.\n\nThe unsigned IPA requires signing before installation. Thank…",
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build253/Nuvio-full-unsigned-arm64.ipa",
+      "size": 104935007
     }
   ],
   "news": [],
