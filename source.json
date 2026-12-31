@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.0-beta.11",
+          "buildVersion": "254",
+          "date": "2026-12-31T18:14:20Z",
+          "localizedDescription": "# Nuvio + IPTV for iOS – Beta 11 (Build 254)\n\n## Sync improvements (#329)\nSeven additional settings now share with compatible TV and Android Mobile builds:\n- 24-hour clock\n- Show Favorites, Recently Watched and All Channels groups\n- Playlist headings in groups\n- Episode numbers\n- Show Live TV in search\n\n## Fixes\n- Restored the in-app VPN profiles/configuration menu and its settings search entry on iOS.\n- Sports Hub now uses the first fresh score as the startup baseline, so reopening the app no longer makes you wait through the configured score delay for the initial update. Later score changes still respect the delay.\n\nThe unsigned IPA requires signing before installation. Thanks to everyone testing and reporting issues!",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.11-build254/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104942609,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.0-beta.10",
           "buildVersion": "253",
           "date": "2026-12-30T11:21:22Z",
@@ -53,15 +62,6 @@
           "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build241/Nuvio-full-unsigned-arm64.ipa",
           "size": 104042126,
           "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.10",
-          "buildVersion": "240",
-          "date": "2026-12-24T11:18:54Z",
-          "localizedDescription": "## What's new\n- New Picture-in-Picture button in the player: keep watching while browsing the app, then expand back into the same player.\n- Fixed an issue where the integrated VPN could disconnect when using Picture-in-Picture. VPN protection remains enforced during supported PiP playback.\n\nThanks to everyone testing and reporting issues. Merry Christmas! ❤️",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build240/Nuvio-full-unsigned-arm64.ipa",
-          "size": 104030198,
-          "minOSVersion": "16.1"
         }
       ],
       "appPermissions": {
@@ -70,11 +70,11 @@
           "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
         }
       },
-      "version": "1.1.0-beta.10",
-      "versionDate": "2026-12-30T11:21:22Z",
-      "versionDescription": "# Nuvio + IPTV for iOS – Beta 10 (Build 253)\n\n## Sports Hub\n- Faster channel and guide matching with persistent cache reuse between launches.\n- Guide-only sports such as darts restore much sooner; improved live score refresh and channel matching.\n- Fixed the Channels From region selector and scoped setting persistence.\n- New sports card styles, consistent posters, My Sports, league choices, spoiler controls, point spreads and better team-name matching.\n\n## Live TV and settings\n- Reorganised Live TV & Extras settings into submenus.\n- Improved guide tabs, channel discovery, missing programme end times, per-guide refresh safeguards and shared guide time shifts.\n- Fixed native iOS picker behaviour in Sports and Quality Rules.\n- Improved Xtream backup-host and Stalker portal handling.\n\n## On Demand\n- Improved Tidy View, banners and posters; add genre and director rows to Home.\n- Fixes for series details, season selection, episode refresh and partial playlist imports.\n\n## Sync and stability\n- Fixed cross-platform favourite and settings sync for compatible versions (#329).\n- Preserve existing playlist/add-on data when temporary responses are empty.\n- Improved Trakt endpoint compatibility, Usenet sync, expired-link recovery, and privacy report redaction.\n\nNuTube and Music remain disabled on iOS. Cross-platform sync should be tested with updated TV/Android builds; back up your settings before testing across older versions.\n\nThe unsigned IPA requires signing before installation. Thank…",
-      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build253/Nuvio-full-unsigned-arm64.ipa",
-      "size": 104935007
+      "version": "1.1.0-beta.11",
+      "versionDate": "2026-12-31T18:14:20Z",
+      "versionDescription": "# Nuvio + IPTV for iOS – Beta 11 (Build 254)\n\n## Sync improvements (#329)\nSeven additional settings now share with compatible TV and Android Mobile builds:\n- 24-hour clock\n- Show Favorites, Recently Watched and All Channels groups\n- Playlist headings in groups\n- Episode numbers\n- Show Live TV in search\n\n## Fixes\n- Restored the in-app VPN profiles/configuration menu and its settings search entry on iOS.\n- Sports Hub now uses the first fresh score as the startup baseline, so reopening the app no longer makes you wait through the configured score delay for the initial update. Later score changes still respect the delay.\n\nThe unsigned IPA requires signing before installation. Thanks to everyone testing and reporting issues!",
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.11-build254/Nuvio-full-unsigned-arm64.ipa",
+      "size": 104942609
     }
   ],
   "news": [],
