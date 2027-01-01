@@ -19,6 +19,24 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.0-beta.12",
+          "buildVersion": "257",
+          "date": "2027-01-01T14:36:19Z",
+          "localizedDescription": "## What's changed\n\n- Fixed the missing Back button in landscape and wide-screen settings layouts on iOS, including the two-pane layout on iPhone Duo and iPad.\n- Preserved standard back navigation in portrait mode.\n\nIncludes the OpenVPN playback buffering fix from build 256.\n\nUnsigned IPA: sign with your preferred sideloading app before installing.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.12-build257/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104962229,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "1.1.0-beta.11",
+          "buildVersion": "256",
+          "date": "2027-01-01T13:55:46Z",
+          "localizedDescription": "## What's changed\n\n- Fixed excessive buffering and stuttering when using the built-in OpenVPN connection on iOS.\n- Improved OpenVPN packet handling to prevent packet loss under sustained playback.\n- Added OpenVPN packet diagnostics to help troubleshoot connection issues.\n\nThe fix is applied automatically. Existing VPN profiles and WireGuard behaviour are unchanged.\n\nUnsigned IPA: sign with your preferred sideloading app before installing.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.11-build256/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104959857,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.0-beta.11",
           "buildVersion": "254",
           "date": "2026-12-31T18:14:20Z",
@@ -44,24 +62,6 @@
           "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build244/Nuvio-full-unsigned-arm64.ipa",
           "size": 104137127,
           "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.10",
-          "buildVersion": "242",
-          "date": "2026-12-24T18:01:17Z",
-          "localizedDescription": "Fixed Built-in Usenet not appearing in the normal movie and TV episode stream picker on iOS.",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build242/Nuvio-full-unsigned-arm64.ipa",
-          "size": 104044084,
-          "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.10",
-          "buildVersion": "241",
-          "date": "2026-12-24T16:54:17Z",
-          "localizedDescription": "Christmas Eve hotfix (Build 241)\n\n- Fixed sports scores overlapping the fullscreen player back button. Scores now appear in the Game action area.\n- Improved native Picture-in-Picture presentation while browsing the app, targeting reports of the floating video disappearing on some iPhones. Tested on a working device; confirmation on affected devices is still welcome.\n\nThanks for testing and Merry Christmas!",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build241/Nuvio-full-unsigned-arm64.ipa",
-          "size": 104042126,
-          "minOSVersion": "16.1"
         }
       ],
       "appPermissions": {
@@ -70,11 +70,11 @@
           "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
         }
       },
-      "version": "1.1.0-beta.11",
-      "versionDate": "2026-12-31T18:14:20Z",
-      "versionDescription": "# Nuvio + IPTV for iOS – Beta 11 (Build 254)\n\n## Sync improvements (#329)\nSeven additional settings now share with compatible TV and Android Mobile builds:\n- 24-hour clock\n- Show Favorites, Recently Watched and All Channels groups\n- Playlist headings in groups\n- Episode numbers\n- Show Live TV in search\n\n## Fixes\n- Restored the in-app VPN profiles/configuration menu and its settings search entry on iOS.\n- Sports Hub now uses the first fresh score as the startup baseline, so reopening the app no longer makes you wait through the configured score delay for the initial update. Later score changes still respect the delay.\n\nThe unsigned IPA requires signing before installation. Thanks to everyone testing and reporting issues!",
-      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.11-build254/Nuvio-full-unsigned-arm64.ipa",
-      "size": 104942609
+      "version": "1.1.0-beta.12",
+      "versionDate": "2027-01-01T14:36:19Z",
+      "versionDescription": "## What's changed\n\n- Fixed the missing Back button in landscape and wide-screen settings layouts on iOS, including the two-pane layout on iPhone Duo and iPad.\n- Preserved standard back navigation in portrait mode.\n\nIncludes the OpenVPN playback buffering fix from build 256.\n\nUnsigned IPA: sign with your preferred sideloading app before installing.",
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.12-build257/Nuvio-full-unsigned-arm64.ipa",
+      "size": 104962229
     }
   ],
   "news": [],
