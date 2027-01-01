@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.0-beta.13",
+          "buildVersion": "258",
+          "date": "2027-01-01T20:07:02Z",
+          "localizedDescription": "### Fixes\n- Fixed an iOS startup crash that could occur after signing in when automatic channel name cleanup was enabled.\n- Made channel name cleanup safely fall back to the original name if the pattern cannot be initialized.\n\nThanks to everyone who provided crash reports and helped investigate.",
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.13-build258/Nuvio-full-unsigned-arm64.ipa",
+          "size": 104956227,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.1.0-beta.12",
           "buildVersion": "257",
           "date": "2027-01-01T14:36:19Z",
@@ -53,15 +62,6 @@
           "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build253/Nuvio-full-unsigned-arm64.ipa",
           "size": 104935007,
           "minOSVersion": "16.1"
-        },
-        {
-          "version": "1.1.0-beta.10",
-          "buildVersion": "244",
-          "date": "2026-12-27T15:25:50Z",
-          "localizedDescription": "# Nuvio + IPTV for iOS – Beta 10 (Build 244)\n\nCore iOS parity update with fixes from the latest Android Mobile release.\n\n- Downloaded videos can now play offline even when in-app VPN protection is enabled. Network playback still requires a protected connection when configured.\n- Improved playlist and On Demand refresh reliability: preserve existing content if a provider response fails.\n- Stream format selection per playlist or across all playlists, with confirmation.\n- Improved multi-channel and group reordering, On Demand category ordering, and playlist selection.\n- Sports Hub league following, filtering, and channel matching improvements.\n- ClearKey playback, profile/account-switch sync safeguards, download error handling, and other upstream fixes.\n\nNuTube and Music remain disabled on iOS; the focus is on core playback and stability. The unsigned IPA requires signing before installation.\n\nThanks to everyone testing and reporting issues!",
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build244/Nuvio-full-unsigned-arm64.ipa",
-          "size": 104137127,
-          "minOSVersion": "16.1"
         }
       ],
       "appPermissions": {
@@ -70,11 +70,11 @@
           "NSLocalNetworkUsageDescription": "Nuvio finds and connects to media servers and shared folders on your local network."
         }
       },
-      "version": "1.1.0-beta.12",
-      "versionDate": "2027-01-01T14:36:19Z",
-      "versionDescription": "## What's changed\n\n- Fixed the missing Back button in landscape and wide-screen settings layouts on iOS, including the two-pane layout on iPhone Duo and iPad.\n- Preserved standard back navigation in portrait mode.\n\nIncludes the OpenVPN playback buffering fix from build 256.\n\nUnsigned IPA: sign with your preferred sideloading app before installing.",
-      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.12-build257/Nuvio-full-unsigned-arm64.ipa",
-      "size": 104962229
+      "version": "1.1.0-beta.13",
+      "versionDate": "2027-01-01T20:07:02Z",
+      "versionDescription": "### Fixes\n- Fixed an iOS startup crash that could occur after signing in when automatic channel name cleanup was enabled.\n- Made channel name cleanup safely fall back to the original name if the pattern cannot be initialized.\n\nThanks to everyone who provided crash reports and helped investigate.",
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.13-build258/Nuvio-full-unsigned-arm64.ipa",
+      "size": 104956227
     }
   ],
   "news": [],
